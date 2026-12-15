@@ -201,3 +201,7 @@ tools list (list-agents, run-agent-tests, get-agent-test-run, ...).
   manual deploys, bump `MCP_VERSION` in the `Dockerfile`.
 - **Single-tenant variant** (one org, no per-user key): drop `--disable-static-auth`
   and add `--api-key-auth sk_...` to the `ENTRYPOINT`; clients then need no key.
+
+## License
+
+This project is licensed under the [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0). See [LICENSE](LICENSE).
